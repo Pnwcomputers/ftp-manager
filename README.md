@@ -421,7 +421,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) f
 - 🐛 **Bug Reports**: Open an issue on GitHub
 - 💡 **Feature Requests**: Open an issue with [FEATURE] tag
 - 📱 **Mobile Issues**: Include device/browser details
-- 🔒 **Security Issues**: Email [pnwcomputers@pm.me](mailto:pnwcomputers@pm.me) (see [SECURITY.md](.github/SECURITY.md))
+- 🔒 **Security Issues**: Email [pnwcomputers@pm.me](mailto:pnwcomputers@pm.me) (see [SECURITY.md](SECURITY.md))
 
 ---
 
