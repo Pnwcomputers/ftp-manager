@@ -359,7 +359,7 @@ The system automatically logs all security events including mobile interactions:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
 
 ## 📋 Changelog
 
@@ -421,7 +421,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - 🐛 **Bug Reports**: Open an issue on GitHub
 - 💡 **Feature Requests**: Open an issue with [FEATURE] tag
 - 📱 **Mobile Issues**: Include device/browser details
-- 🔒 **Security Issues**: Email [support@pnwcomputers.com](mailto:support@pnwcomputers.com)
+- 🔒 **Security Issues**: Email [pnwcomputers@pm.me](mailto:pnwcomputers@pm.me) (see [SECURITY.md](.github/SECURITY.md))
 
 ---
 
